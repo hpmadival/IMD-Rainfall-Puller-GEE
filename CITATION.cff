@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this app, please cite it."
+title: "IMD Rainfall Puller (Google Earth Engine app)"
+authors:
+  - given-names: "Harshit Prakash"
+    family-names: "Madival"
+    affiliation: "NITK Surathkal"
+version: "1.0.0"
+license: MIT
